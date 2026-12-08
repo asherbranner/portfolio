@@ -1,0 +1,3 @@
+# Bundle size budget (bytes). Re-baseline: run scripts/bundle_size.sh, round the
+# reported bytes UP to the nearest 50 KB (e.g. 900001 -> 950000), and commit.
+875000

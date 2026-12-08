@@ -1,5 +1,8 @@
 name: CI
 
+permissions:
+  contents: read
+
 on:
   push:
     branches: [main]
@@ -28,3 +31,6 @@ jobs:
 
       - name: Syntax check (node --check) across top-level JS
         run: for f in *.js; do node --check "$f"; done
+
+      - name: Bundle size budget
+        run: bash scripts/bundle_size.sh
