@@ -32,5 +32,7 @@ jobs:
       - name: Syntax check (node --check) across top-level JS
         run: for f in *.js; do node --check "$f"; done
 
+      - name: Bundle budget checker test
+        run: bash tests/bundle_size.test.sh
       - name: Bundle size budget
         run: bash scripts/bundle_size.sh
